@@ -1,90 +1,53 @@
-# Hi there, I'm UMAR MUKTHAR 👋
+# Umar Mukthar
 
-[![Architect](https://img.shields.io/badge/Architect-UMAR%20MUKTHAR-8b5cf6?style=for-the-badge&logo=github)](https://github.com/UMARMUKTHAR03)
-[![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Machine%20Learning-10b981?style=for-the-badge&logo=openai)](https://github.com/UMARMUKTHAR03)
-[![Systems](https://img.shields.io/badge/Systems-Production%20Full--Stack-06b6d4?style=for-the-badge&logo=fastapi)](https://github.com/UMARMUKTHAR03)
-[![License](https://img.shields.io/badge/License-MIT%202026-f59e0b?style=for-the-badge)](./LICENSE)
+**AI / ML · Generative AI · Full-Stack Development**
 
-> 🚀 **Lead AI & Machine Learning Systems Architect | Full-Stack Software Engineer**  
-> *Architecting high-throughput, low-latency machine learning models, explainable AI pipelines, and enterprise-grade distributed web applications.*
+I build practical AI applications, machine learning pipelines and web software, with an emphasis on explainability, reliable APIs and usable interfaces.
 
----
+- **Education:** B.E. Computer Science and Engineering (Artificial Intelligence & Machine Learning), Chennai Institute of Technology (2022–2026).
+- **Currently building:** ChatTPG, an independent multimodal AI workspace with hosted and self-hosted modes.
+- **Based in the UAE** · Open to AI/ML, Python backend, data science and full-stack opportunities.
 
-## 🌟 Featured & Pinned Repositories (Top 6 Systems)
+[Portfolio](https://umar-mukthar.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/umarmukthar03/) · [Email](mailto:umarom98425@gmail.com)
 
-Here are my top production-grade systems showcasing end-to-end engineering across **Machine Learning**, **Generative AI**, **Computer Vision**, and **Enterprise Software**:
+## Selected projects
 
----
+### Generative AI and NLP
+| Project | What it does | Technologies | Demo |
+| :-- | :-- | :-- | :-- |
+| [ChatTPG](https://github.com/UMARMUKTHAR03/ai-assistant) | Independent multimodal assistant: chat, voice, documents, provider selection and private workspace tools. | Python, FastAPI, JavaScript, Firebase, Docker | [Open app](https://bot-assistant-umarmukthar03.onrender.com/chattpg/) |
+| [OmniMind AI](https://github.com/UMARMUKTHAR03/rag-ai-chatbot) | Document Q&A with hybrid semantic and keyword retrieval, source citations and multimodal input. | Python, FastAPI, React, TypeScript, RAG | [Demo](https://umarmukthar03.github.io/rag-ai-chatbot/) |
+| [NeuroText AI V2](https://github.com/UMARMUKTHAR03/predictive-text-generator) | Predictive writing with a local BiLSTM and a separate cloud-model writing mode. | PyTorch, FastAPI, React, Cloudflare Workers AI | [Demo](https://umarmukthar03.github.io/predictive-text-generator/) |
 
-### 1. 🛡️ [FraudGuard AI &mdash; Enterprise Real-Time Fraud Detection & Anomaly Intelligence Engine](https://github.com/UMARMUKTHAR03/fraud-detection-system)
-> **Domain:** Machine Learning &bull; Financial Cyber Defense &bull; Explainable AI (SHAP)  
-> 🌐 **Live Interactive Intelligence Studio:** [https://umarmukthar03.github.io/fraud-detection-system/](https://umarmukthar03.github.io/fraud-detection-system/)
+### Machine learning, computer vision and data science
+| Project | What it does | Technologies | Demo |
+| :-- | :-- | :-- | :-- |
+| [ChurnIQ](https://github.com/UMARMUKTHAR03/customer-churn-prediction) | Customer churn prediction with SHAP explanations, what-if analysis and CSV batch inference. | Python, scikit-learn, SHAP, Flask, Docker | [Demo](https://umarmukthar03.github.io/customer-churn-prediction/) |
+| [FraudGuard AI](https://github.com/UMARMUKTHAR03/fraud-detection-system) | Fraud-risk scoring and explainable decision-support prototype evaluated on synthetic data. | XGBoost, SHAP, FastAPI, SQLite | [Demo](https://umarmukthar03.github.io/fraud-detection-system/) |
+| [Image Recognition App](https://github.com/UMARMUKTHAR03/image-recognition-app) | ImageNet classification with MobileNetV3 and Grad-CAM visual explanations. | PyTorch, FastAPI, React | [Demo](https://umarmukthar03.github.io/image-recognition-app/) |
+| [MarketIQ](https://github.com/UMARMUKTHAR03/market-iq-dashboard) | Sales analytics and forecasting dashboard with interactive scenario analysis. | Python, SQL, Streamlit, Plotly, Prophet | [Demo](https://umarmukthar03.github.io/market-iq-dashboard/) |
 
-- **Core AI/ML Stack:** `Python 3.11+`, `FastAPI`, `XGBoost`, `LightGBM`, `Random Forest`, `Isolation Forest`, `SHAP`, `Scikit-Learn`, `Docker`.
-- **Capabilities:** Sub-5ms real-time inference across 32 txn/sec streaming feed; dynamic haversine geo-velocity jump calculation; local SHAP waterfall attribution trees for GDPR Art. 22 compliance; 1-click SOC incident triage (*Freeze Account*, *Step-Up 2FA*).
-- **Validation Benchmarks:** **`0.984 ROC-AUC`**, **`0.892 PR-AUC`**, **`96.8% Precision`**, **`94.2% Recall`**, **`0.04% FPR`** on IEEE-CIS benchmark.
+### Full-stack applications
+| Project | What it does | Technologies | Demo |
+| :-- | :-- | :-- | :-- |
+| [BazaarFlow LUXE](https://github.com/UMARMUKTHAR03/ecommerce-platform) | E-commerce storefront, catalog, cart and checkout workflow. | Next.js, NestJS, TypeScript, PostgreSQL | [Storefront](https://bazaarflow-luxe.vercel.app/) |
+| [CodersCave Mini Projects Hub](https://github.com/UMARMUKTHAR03/coderscave-mini-projects-hub) | Four internship mini-projects modernized into one responsive web application. | Python, React, TypeScript, Web APIs | [Demo](https://umarmukthar03.github.io/coderscave-mini-projects-hub/) |
 
----
+## Engineering highlights
 
-### 2. 🤖 [RAG AI Chatbot &mdash; Enterprise Document Knowledge Engine & Assistant](https://github.com/UMARMUKTHAR03/rag-ai-chatbot)
-> **Domain:** Generative AI &bull; Large Language Models &bull; Retrieval-Augmented Generation (RAG)  
-> 🌐 **Live Interactive Platform:** [https://umarmukthar03.github.io/rag-ai-chatbot/](https://umarmukthar03.github.io/rag-ai-chatbot/)
+- **ChatTPG:** latest verified release passed all [7 GitHub CI checks](https://github.com/UMARMUKTHAR03/ai-assistant/actions/runs/52761920822), with automated backend and browser coverage.
+- **ChurnIQ:** documented holdout ROC-AUC of **0.9483** and F1 of **0.8995** on 1,210 unseen records. [Evaluation details](https://github.com/UMARMUKTHAR03/customer-churn-prediction).
+- **FraudGuard AI:** synthetic-benchmark decision support, with model explanations and recommendation-only actions, not a bank-integrated system.
 
-- **Core AI Stack:** `Python`, `FastAPI`, `ChromaDB / FAISS`, `SentenceTransformers`, `PyPDF`, `HTML5/JS`.
-- **Capabilities:** In-browser and API document upload (`.pdf`, `.txt`, `.docx`); sliding-window semantic chunking with overlap; cosine similarity top-$k$ nearest neighbors retrieval; cited answer generation with page/paragraph source attribution.
+## Technical toolkit
 
----
+| Area | Tools and methods |
+| :-- | :-- |
+| **Languages** | Python, SQL, Java, JavaScript, TypeScript |
+| **AI / ML** | PyTorch, scikit-learn, XGBoost, SHAP, NLP, computer vision, RAG, vector retrieval |
+| **Web / Backend** | FastAPI, Flask, React, Next.js, NestJS, REST APIs, Tailwind CSS |
+| **Data / DevOps** | PostgreSQL, SQLite, Git, Docker, GitHub Actions, Render, GitHub Pages |
 
-### 3. 👁️ [Image Recognition App &mdash; Deep Learning Computer Vision & Image Recognition Studio](https://github.com/UMARMUKTHAR03/image-recognition-app)
-> **Domain:** Deep Learning &bull; Computer Vision &bull; Neural Image Classification  
-> 🌐 **Live Interactive Platform:** [https://umarmukthar03.github.io/image-recognition-app/](https://umarmukthar03.github.io/image-recognition-app/)
+I am interested in building useful AI products and improving model evaluation, system design, and software reliability.
 
-- **Core AI Stack:** `Python`, `TensorFlow / Keras`, `MobileNetV3 / ResNet`, `Flask`, `OpenCV`, `WebGL`.
-- **Capabilities:** Multi-class object classification across 1,000 ImageNet categories; live webcam and drag-and-drop file ingestion; confidence probability ranking with top-5 softmax distributions; bounding box visualizer and class taxonomy search.
-
----
-
-### 4. ✍️ [Predictive Text Generator &mdash; Deep Learning LSTM Next-Word Prediction & NLP Engine](https://github.com/UMARMUKTHAR03/predictive-text-generator)
-> **Domain:** Natural Language Processing (NLP) &bull; Deep Learning &bull; Recurrent Neural Networks (LSTM)  
-> 🌐 **Live Interactive Platform:** [https://umarmukthar03.github.io/predictive-text-generator/](https://umarmukthar03.github.io/predictive-text-generator/)
-
-- **Core AI Stack:** `Python`, `TensorFlow / PyTorch`, `Bidirectional LSTM`, `Embedding Layers`, `Jupyter`.
-- **Capabilities:** Real-time next-word autocomplete and continuous sentence synthesis; adjustable temperature ($0.1$ to $1.5$) controlling stochastic creativity; top-$k$ softmax probability bar telemetry; live LSTM internal forget, input, and output gate simulation.
-
----
-
-### 5. 🛍️ [BazaarFlow LUXE &mdash; Next-Gen Full-Stack E-Commerce Platform](https://github.com/UMARMUKTHAR03/ecommerce-platform)
-> **Domain:** Enterprise Full-Stack  &bull; Omnichannel Payments  
-> 🌐 **Live Interactive Platform:** [https://umarmukthar03.github.io/ecommerce-platform/](https://umarmukthar03.github.io/ecommerce-platform/)
-
-- **Core Stack:** `Next.js 16 (App Router)`, `React 19`, `NestJS`, `TypeScript`, `Stripe Payment Intents`, `Meilisearch`, `Upstash Redis`, `Supabase PostgreSQL`.
-- **Capabilities:** High-conversion luxury storefront; sub-10ms faceted catalog search; real-time slide-out cart telemetry with free shipping progress; multi-step checkout with 3D interactive flip credit card simulator; multi-currency conversion ($/€/£/₹).
-
----
-
-### 6. 📈 [MarketIQ &mdash; Enterprise Real-Time Financial Intelligence & AI Sales Forecasting](https://github.com/UMARMUKTHAR03/market-iq-dashboard)
-> **Domain:** Time-Series AI &bull; Business Intelligence &bull; SQL Data Lake  
-> 🌐 **Live Interactive Platform:** [https://umarmukthar03.github.io/market-iq-dashboard/](https://umarmukthar03.github.io/market-iq-dashboard/)
-
-- **Core Stack:** `Python 3.11+`, `Streamlit`, `Plotly`, `Facebook Prophet`, `SQLAlchemy`, `SQLite / PostgreSQL`.
-- **Capabilities:** SQL analytical engine processing 12,000 commercial order records ($6.93M Gross Revenue); Facebook Prophet additive regression model forecasting 6-month revenue trajectories with 95% Bayesian confidence intervals; interactive scenario simulator modeling margin impact of ad spend and pricing elasticity.
-
----
-
-## 🛠️ Technical Competency Matrix
-
-| Discipline | Core Technologies |
-| :--- | :--- |
-| **Artificial Intelligence &amp; ML** | XGBoost, LightGBM, Scikit-Learn, PyTorch, TensorFlow, SHAP, Prophet, SMOTE |
-| **Generative AI &amp; NLP** | Retrieval-Augmented Generation (RAG), Vector Embeddings (FAISS, ChromaDB), LSTM, Transformers |
-| **Full-Stack &amp; APIs** | FastAPI, NestJS, Next.js 16, React 19, TypeScript, Python, Node.js, TailwindCSS |
-| **Databases &amp; Caching** | PostgreSQL (Supabase), SQLite, Upstash Redis, Meilisearch Vector Search |
-| **DevOps &amp; Cloud** | Docker, Docker Compose, Git, GitHub Actions, Linux, GitHub Pages SPA |
-
----
-
-## 📬 Contact & Connect
-
-- 💼 **GitHub:** [@UMARMUKTHAR03](https://github.com/UMARMUKTHAR03)
-- 📧 **Email:** [umarom98425@gmail.com](mailto:umarom98425@gmail.com)
-- 📄 **License:** All repositories published under the [MIT License (c) 2026 UMAR MUKTHAR](https://github.com/UMARMUKTHAR03).
+[Explore all repositories](https://github.com/UMARMUKTHAR03?tab=repositories)
