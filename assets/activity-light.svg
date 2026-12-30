@@ -4,7 +4,7 @@
 <rect x="1" y="1" width="838" height="210" rx="12" fill="#ffffff" stroke="#ddd9d0" stroke-width="1.5"/>
 <text x="28" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#059669">ACTIVITY LEDGER  ·  OFFICIAL GITHUB DATA</text>
 <text x="812" y="29" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#525a66">34 active days  ·  Peak: 86 (2026-10-27)</text>
-<text x="28" y="53" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">409 <tspan font-size="13" font-weight="400" fill="#4b5563">contributions in the last 12 months</tspan></text>
+<text x="28" y="53" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#111827">411 <tspan font-size="13" font-weight="400" fill="#4b5563">contributions in the last 12 months</tspan></text>
 <text x="34" y="107" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#525a66">Mon</text>
 <text x="34" y="135" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#525a66">Wed</text>
 <text x="34" y="163" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#525a66">Fri</text>
