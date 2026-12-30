@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 28" width="48" height="28" role="img" aria-label="BI">
+<title>BI</title>
+<desc>Domain badge BI</desc>
+
+
+<rect x="1" y="1" width="46" height="26" rx="6" fill="#f2f0ea" stroke="#0891b2" stroke-width="1.2" stroke-opacity="0.75"/>
+<text x="24" y="18" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#0891b2">BI</text>
+
+</svg>

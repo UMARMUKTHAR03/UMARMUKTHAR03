@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 198" width="420" height="198" role="img" aria-label="ChurnIQ — Illustrative ROC and SHAP Schematic">
+<title>ChurnIQ — Illustrative ROC and SHAP Schematic</title>
+<desc>03 · EXPLAINABLE ML — AUC 0.9483. ROC curve and SHAP bars are illustrative schematics, not plotted model outputs.</desc>
+
+
+<defs>
+  <pattern id="cdotA-dark-03" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.9" fill="#1e2a38"/>
+  </pattern>
+</defs>
+<rect x="1" y="1" width="418" height="196" rx="12" fill="#111720" stroke="#212c3b" stroke-width="1.5"/>
+<rect x="2" y="2" width="416" height="194" rx="11" fill="url(#cdotA-dark-03)" opacity="0.55"/>
+<line x1="16" y1="36" x2="404" y2="36" stroke="#212c3b" stroke-width="1"/>
+<circle cx="24" cy="20" r="3.2" fill="#10b981"/>
+<text x="34" y="23.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#f3f5f8">03 · EXPLAINABLE ML</text>
+<text x="402" y="23.5" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="500" letter-spacing="0.8" fill="#10b981">AUC 0.9483</text>
+
+<!-- ROC panel -->
+<rect x="28" y="52" width="166" height="108" rx="8" fill="#080c11" stroke="#304154" stroke-width="1.1"/>
+<text x="40" y="69" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" font-weight="700" fill="#f3f5f8">ROC (SCHEMATIC)</text>
+<text x="182" y="69" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" fill="#10b981">0.9483</text>
+<line x1="42" y1="146" x2="178" y2="146" stroke="#304154" stroke-width="1"/>
+<line x1="42" y1="80" x2="42" y2="146" stroke="#304154" stroke-width="1"/>
+<line x1="42" y1="146" x2="178" y2="80" stroke="#64748b" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+<path d="M42 146 L48 112 L58 92 L76 84 L110 81 L178 80 L178 146 Z" fill="#10b981" opacity="0.18"/>
+<path d="M42 146 L48 112 L58 92 L76 84 L110 81 L178 80" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="58" cy="92" r="3.5" fill="#f3f5f8" stroke="#10b981" stroke-width="1.5"/>
+
+<!-- SHAP diverging bars panel -->
+<rect x="210" y="52" width="182" height="108" rx="8" fill="#080c11" stroke="#304154" stroke-width="1.1"/>
+<text x="222" y="69" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" font-weight="700" fill="#f3f5f8">SHAP (SCHEMATIC)</text>
+<text x="380" y="69" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" fill="#64748b">ILLUSTRATIVE</text>
+<line x1="308" y1="79" x2="308" y2="150" stroke="#304154" stroke-width="1"/>
+<!-- Positive risk (+amber) -->
+<text x="222" y="92" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#94a3b8">Contract</text>
+<rect x="308" y="84" width="60" height="9" rx="2.5" fill="#f59e0b" opacity="0.88"/>
+<text x="222" y="110" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#94a3b8">Monthly $</text>
+<rect x="308" y="102" width="42" height="9" rx="2.5" fill="#f59e0b" opacity="0.65"/>
+<!-- Protective (-emerald) -->
+<text x="222" y="128" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#94a3b8">Tenure</text>
+<rect x="266" y="120" width="42" height="9" rx="2.5" fill="#10b981" opacity="0.88"/>
+<text x="222" y="146" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" fill="#94a3b8">Support</text>
+<rect x="278" y="138" width="30" height="9" rx="2.5" fill="#06b6d4" opacity="0.72"/>
+
+<text x="28" y="180" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#64748b">1,210 UNSEEN HOLDOUT  ·  F1 0.8995  ·  PRECISION 97.7%</text>
+
+
+</svg>

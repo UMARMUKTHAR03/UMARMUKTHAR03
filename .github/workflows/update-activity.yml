@@ -1,0 +1,81 @@
+name: Update Activity Ledger
+
+on:
+  schedule:
+    # Weekly refresh every Monday at 03:17 UTC
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-activity-ledger
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate SVGs (read-only)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch official GitHub contribution data and render SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python scripts/update_activity.py
+
+      - name: Validate generated SVG XML
+        run: |
+          python -c "import xml.etree.ElementTree as ET; ET.parse('assets/activity-dark.svg'); ET.parse('assets/activity-light.svg')"
+
+      - name: Upload generated activity SVGs
+        uses: actions/upload-artifact@v4
+        with:
+          name: activity-svgs
+          path: |
+            assets/activity-dark.svg
+            assets/activity-light.svg
+          retention-days: 1
+
+  commit:
+    name: Commit changed SVGs
+    needs: generate
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download validated activity SVGs
+        uses: actions/download-artifact@v4
+        with:
+          name: activity-svgs
+          path: assets
+
+      - name: Commit only if activity SVGs changed
+        run: |
+          if git diff --quiet -- assets/activity-dark.svg assets/activity-light.svg; then
+            echo "Activity SVGs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/activity-dark.svg assets/activity-light.svg
+          git commit -m "chore: refresh GitHub activity ledger SVGs"
+          git push
+
